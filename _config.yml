@@ -1,0 +1,8 @@
+title: My Site
+tagline: A simple site using Just The Docs theme
+description: >-
+  A GitHub Pages site built with the Just The Docs theme.
+nav:
+  - Home: /
+  - About: /about
+  - Contact: /contact
