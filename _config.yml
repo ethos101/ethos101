@@ -12,4 +12,4 @@ color_scheme: light
 search_enabled: true
 heading_anchors: true
 nav_enabled: true
-footer_content: '© 2024 Ethos 101 — Built with <a href="https://just-the-docs.com">Just The Docs</a>'
+footer_content: 'Ethos 101 — Built with <a href="https://just-the-docs.com">Just The Docs</a>'
