@@ -3,21 +3,13 @@ tagline: Building Character and Trust
 description: >-
   An educational resource for understanding ethos, building credibility,
   and making ethical decisions in personal and professional contexts.
-nav:
-  - Home: /
-  - What is Ethos?: /what-is-ethos
-  - Building Credibility: /building-credibility
-  - Ethical Frameworks: /ethical-frameworks
-  - Case Studies: /case-studies
-  - Self-Assessment: /self-assessment
-  - Resources: /resources
-  - About: /about
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
   - jekyll-redirect-from
 remote_theme: just-the-docs/just-the-docs@v0.12.0
-color_scheme: default
+color_scheme: light
 search_enabled: true
-heading_anchors: 3
-footer_content: '© 2024 Ethos 101 — Built with [Just The Docs](https://just-the-docs.com)'
+heading_anchors: true
+nav_enabled: true
+footer_content: '© 2024 Ethos 101 — Built with <a href="https://just-the-docs.com">Just The Docs</a>'

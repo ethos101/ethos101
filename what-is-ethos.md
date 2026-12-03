@@ -2,6 +2,7 @@
 layout: default
 title: What is Ethos?
 permalink: /what-is-ethos
+nav_order: 2
 ---
 
 # What is Ethos?

@@ -2,6 +2,7 @@
 layout: default
 title: Building Credibility
 permalink: /building-credibility
+nav_order: 3
 ---
 
 # Building Credibility

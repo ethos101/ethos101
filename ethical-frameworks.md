@@ -2,6 +2,7 @@
 layout: default
 title: Ethical Frameworks
 permalink: /ethical-frameworks
+nav_order: 4
 ---
 
 # Ethical Frameworks

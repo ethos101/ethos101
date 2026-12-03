@@ -2,6 +2,7 @@
 layout: default
 title: Case Studies
 permalink: /case-studies
+nav_order: 5
 ---
 
 # Case Studies

@@ -2,6 +2,7 @@
 layout: default
 title: Self-Assessment
 permalink: /self-assessment
+nav_order: 6
 ---
 
 # Self-Assessment

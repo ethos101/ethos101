@@ -2,6 +2,7 @@
 layout: default
 title: Contact
 permalink: /contact
+nav_exclude: true
 ---
 
 # Contact
