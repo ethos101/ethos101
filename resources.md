@@ -111,7 +111,3 @@ Curated links to deepen your understanding of ethos, ethics, and character devel
 ## Contributing
 
 Want to suggest resources? Submit additions via the site's contact form or create a pull request on GitHub.
-
----
-
-*Last updated: December 2024*
