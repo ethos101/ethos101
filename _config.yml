@@ -5,5 +5,24 @@ description: >-
   and making ethical decisions in personal and professional contexts.
 nav:
   - Home: /
+  - What is Ethos?: /what-is-ethos
+  - Building Credibility: /building-credibility
+  - Ethical Frameworks: /ethical-frameworks
+  - Case Studies: /case-studies
+  - Self-Assessment: /self-assessment
+  - Resources: /resources
   - About: /about
-  - Contact: /contact
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+theme: just-the-docs
+color_scheme: default
+font_size: 80
+font_family: system
+heading_font: system
+anchor:
+  visible: true
+mermaid:
+  enabled: false
+search: always
+footer_content: '© 2024 Ethos 101 — Built with [Just The Docs](https://just-the-docs.com)'
