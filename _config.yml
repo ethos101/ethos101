@@ -13,16 +13,11 @@ nav:
   - Resources: /resources
   - About: /about
 plugins:
+  - jekyll-remote-theme
   - jekyll-sitemap
   - jekyll-redirect-from
-theme: just-the-docs
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 color_scheme: default
-font_size: 80
-font_family: system
-heading_font: system
-anchor:
-  visible: true
-mermaid:
-  enabled: false
-search: always
+search_enabled: true
+heading_anchors: 3
 footer_content: '© 2024 Ethos 101 — Built with [Just The Docs](https://just-the-docs.com)'
