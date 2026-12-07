@@ -52,26 +52,9 @@ This site follows a logical progression:
 7. **Resources** — Further learning materials
 8. **About** — This page
 
-## Contributing
-
-We welcome contributions! If you'd like to:
-
-- Suggest additional resources
-- Propose new content
-- Report errors or improvements
-
-Please use the contact form on the site or reach out via GitHub.
-
 ## Acknowledgments
 
 This site draws from centuries of philosophical thought, particularly Aristotle's work on rhetoric and ethics. We've synthesized ideas from many thinkers into accessible formats for modern learners.
-
-## Contact
-
-For questions, suggestions, or feedback:
-
-- Email: ethos@example.com
-- GitHub: ethos101/ethos101 repository
 
 ---
 
